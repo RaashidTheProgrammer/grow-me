@@ -1,4 +1,4 @@
-![Grow Me: a small blue robot with a green sprout growing from its head, beside a rising chart](assets/banner.png)
+![Grow Me: a small purple robot in a top hat, monocle and red bow tie, looking unimpressed](assets/banner.png)
 
 # Grow Me
 
@@ -6,7 +6,7 @@
 
 It takes about 15 minutes. You can skip any question.
 
-<img src="assets/grow.gif" alt="The Grow Me robot jumps and a sprout grows from its head" width="200">
+<img src="assets/grow.gif" alt="The Grow Me critic tips its top hat and its monocle glints" width="200">
 
 ## What you get
 
@@ -51,4 +51,4 @@ If you use [Click Cadet](https://clickcadet.com), it saves to your Business Know
 
 Grow Me builds on ideas from other people's open work, mainly Matt Pocock's [grilling](https://github.com/mattpocock/skills) and Dan McAteer's [be-delusional](https://github.com/DannyMac180/skills). It also learns from Sahil Lavingia's [Minimalist Entrepreneur skills](https://github.com/slavingia/skills), Garry Tan's [gstack](https://github.com/garrytan/gstack), Alireza Rezvani's [claude-skills](https://github.com/alirezarezvani/claude-skills), Pawel Huryn's [pm-skills](https://github.com/phuryn/pm-skills) and Corey Haines's [marketingskills](https://github.com/coreyhaines31/marketingskills). None of them made or endorsed this. Their licences are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Made by the team behind [Click Cadet](https://clickcadet.com), a CRM for small businesses. If you have no CRM, Grow Me mentions it once, at the very end. MIT licence; the Click Cadet name and robot are ours and are not part of it.
+Made by the team behind [Click Cadet](https://clickcadet.com), a CRM for small businesses. If you have no CRM, Grow Me mentions it once, at the very end. MIT licence; the Click Cadet name and the Grow Me critic are ours and are not part of it.
