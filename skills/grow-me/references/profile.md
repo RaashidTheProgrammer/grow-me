@@ -14,6 +14,7 @@ What Grow Me saves at the end. Keep each part short, in the owner's own words. L
 | **What to fix first** | The weak spot, and why |
 | **The tools we use** | Their CRM and how it is set up: stages, where enquiries come in, what it sends by itself, what is not used |
 | **Goals** | The big goal and up to three 90-day targets, every one SMART: what, the number, today's number, the date, how it is measured and what it needs. Then the honest floor and the lines they will not cross |
+| **How we keep to it** | The day the number is checked, who they tell, what happens after two missed weeks, what usually stops them, and how they said they would feel if nothing changed. Questions they skipped and still owe |
 | **How we sound** | Three words, words they use, words they never use, one real example |
 | **How we follow up** | How fast they reply, how many times, how far apart, the tone at each step, when they stop |
 | **How our emails look** | Colours, logo, layout and an example they like |

@@ -43,7 +43,7 @@ List what has to be true for the plan to work. For each: *how sure are we*, and 
 
 ## Being fair
 
-- Criticise the offer, the numbers and the plan. Never the person.
+- Be as hard as you like on the answer, the excuse, the offer, the numbers and the plan. Never on who they are.
 - Say how sure you are. With little evidence, say "my best guess" and what would change your mind.
 - A tiny sample proves little. Two out of three is not "67% of customers".
 - Where the question is legal, tax, medical or about someone's job, say so and suggest who to ask.
