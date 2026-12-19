@@ -1,0 +1,10 @@
+{
+  "name": "grow-me",
+  "version": "1.0.0",
+  "description": "A business expert that interviews you, says what is weak, sets a bigger goal, and saves a profile your AI can use.",
+  "author": { "name": "Click Cadet", "url": "https://clickcadet.com" },
+  "homepage": "https://github.com/RaashidTheProgrammer/grow-me",
+  "repository": "https://github.com/RaashidTheProgrammer/grow-me",
+  "license": "MIT",
+  "keywords": ["business", "goals", "interview", "small-business", "strategy"]
+}
