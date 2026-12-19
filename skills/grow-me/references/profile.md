@@ -12,7 +12,8 @@ What Grow Me saves at the end. Keep each part short, in the owner's own words. L
 | **What the business does not do** | Work they turn away |
 | **Why people choose us** | Proof that is true today, each item marked known or believed |
 | **What to fix first** | The weak spot, and why |
-| **Goals** | The big goal with its number, today's number and the date; the honest floor; the lines they will not cross; the 90-day plan |
+| **The tools we use** | Their CRM and how it is set up: stages, where enquiries come in, what it sends by itself, what is not used |
+| **Goals** | The big goal and up to three 90-day targets, every one SMART: what, the number, today's number, the date, how it is measured and what it needs. Then the honest floor and the lines they will not cross |
 | **How we sound** | Three words, words they use, words they never use, one real example |
 | **How we follow up** | How fast they reply, how many times, how far apart, the tone at each step, when they stop |
 | **How our emails look** | Colours, logo, layout and an example they like |
@@ -30,9 +31,11 @@ With the Click Cadet tools connected:
 
 If the tools offer more than this, follow what the tools say: they are newer than this file.
 
-## Saving without Click Cadet
+## Saving somewhere else
 
-Write `business-profile.md` with the date at the top and one heading for each part. Give the owner the text as well, so they can paste it into any AI they use.
+**A file:** write `business-profile.md` with the date at the top and one heading for each part. Give the owner the text as well, so they can paste it into any AI they use.
+
+**Their CRM:** never overwrite a field that already holds something. Put the whole profile in one place, and tell the owner where it is.
 
 ## Keeping it true
 
